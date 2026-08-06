@@ -39,7 +39,10 @@ int main(int argc, char** argv)
 	t_m bsq;
 
 	if (argc != 2)
+	{
+		fputs("Error: Needs at least 1 parameters\n", stdout);
 		return 1;
+	}
 
 	t_m info = parse(argv[1]);
 	
